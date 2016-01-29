@@ -1,4 +1,3 @@
-[TOC]
 # Streams using Storm
 As CTA is going to produce a huge stream of data, one need to ensure to have enough machines to process this data.
 Apache Storm is an approach for simple handling of a cluster and deploying tasks (a.k.a topologies) for processing the data.
